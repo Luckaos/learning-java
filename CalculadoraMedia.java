@@ -22,8 +22,12 @@ public class CalculadoraMedia {
         double somaNotas = nota1 + nota2 + nota3 + nota4;
         double mediaNotas = somaNotas / 4;
 
-        System.out.printf("\n\n\nA média final do aluno %s é: %.2f%n", nome, mediaNotas);
-        System.out.println("\n=====================================");
+        System.out.print("\033[H\033[2J");
+        System.out.flush();
+
+        System.out.println("=========================================");
+        System.out.printf("A média final do aluno %s é: %.2f%n", nome, mediaNotas);
+        System.out.println("=========================================");
 
         teclado.close();
 
